@@ -1,0 +1,37 @@
+{
+    "manifest_version": 3,
+    "name": "StockFisher",
+    "version": "1.2",
+    "description": "StockFisher",
+    "icons": {
+        "16": "i/Icon/Icon16.png",
+        "48": "i/Icon/Icon48.png",
+        "128": "i/Icon/Icon128.png"
+    },
+    "action": {
+        "default_icon": {
+            "16": "i/Icon/Icon16.png",
+            "48": "i/Icon/Icon48.png",
+            "128": "i/Icon/Icon128.png"
+        },
+        "default_popup": "app/Popup.html"
+    },
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://www.chess.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.chess.com/*"
+            ],
+            "js": [
+                "dist/Main.js"
+            ]
+        }
+    ]
+}

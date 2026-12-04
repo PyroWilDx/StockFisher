@@ -1,0 +1,127 @@
+body {
+    background-color: #141E24;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 10px;
+    width: 200px;
+}
+
+.container {
+    align-items: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.header {
+    align-items: center;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    color: #E96C4C;
+}
+
+.switch-container,
+.button-container {
+    align-items: center;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.switch-text {
+    font-size: 14px;
+    font-weight: bold;
+    color: #FFFFFF;
+}
+
+.switch {
+    display: inline-block;
+    height: 16px;
+    position: relative;
+    width: 36px;
+}
+
+.switch input {
+    height: 0;
+    opacity: 0;
+    width: 0;
+}
+
+.slider {
+    background-color: #40484D;
+    border-radius: 20px;
+    bottom: 0;
+    cursor: pointer;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    transition: 0.4s;
+}
+
+.slider:before {
+    background-color: white;
+    border-radius: 50%;
+    bottom: 3.2px;
+    content: "";
+    height: 10px;
+    left: 3.2px;
+    position: absolute;
+    transition: 0.4s;
+    width: 10px;
+}
+
+input:checked+.slider {
+    background-color: #E96C4C;
+}
+
+input:checked+.slider:before {
+    transform: translateX(20px);
+}
+
+.slider-container {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.slider-label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: -6px;
+    color: #FFFFFF;
+}
+
+#depthSlider {
+    width: 100%;
+}
+
+.styled-button {
+    background-color: #E96C4C;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 6px;
+    padding: 10px 16px;
+    transition: background-color 0.3s ease;
+}
+
+.styled-button:hover {
+    background-color: #CC5940;
+}
+
+.styled-button:active {
+    background-color: #B04537;
+}
